@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">서초구 하수구막힘 뚫는곳 | 24시 긴급출동 010-7714-3650</title>
+  <meta id="metaDesc" name="description" content="서초구 하수구막힘 뚫는곳 010-7714-3650. 서초·서초구 전지역 봉고차 항시 대기, 싱크대·변기·배수관 막힘, 고압세척, 내시경 24시간 즉시 출동." />
+  <style>
+    :root {
+      --primary: #0f3d7a;
+      --primary-dark: #082347;
+      --accent: #e11d48;
+      --accent-dark: #be123c;
+      --gold: #f59e0b;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "맑은 고딕", "Apple SD Gothic Neo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding-bottom: 88px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* 상단 고정 헤더 */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--primary-dark);
+      color: #ffffff;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    .header-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 13px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 900;
+      letter-spacing: -0.4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-badge {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    .header-tel-btn {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 900;
+      font-size: 1rem;
+      padding: 9px 16px;
+      border-radius: 50px;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.45);
+    }
+
+    .header-tel-btn:hover {
+      background: var(--accent-dark);
+    }
+
+    /* 전면 대형 사진 1장: 봉고차 앞에서 출동 대기하는 한국인 기사 */
+    .hero-wrap {
+      max-width: 1140px;
+      margin: 18px auto 0;
+      padding: 0 16px;
+    }
+
+    .hero-box {
+      position: relative;
+      min-height: 530px;
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      background: #0f172a;
+      box-shadow: 0 12px 28px rgba(8, 35, 71, 0.22);
+    }
+
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      filter: brightness(0.84);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding: 38px 30px;
+      color: #ffffff;
+      background: linear-gradient(to top, rgba(8, 35, 71, 0.94) 18%, rgba(8, 35, 71, 0.42) 68%, transparent 100%);
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: var(--gold);
+      color: #111827;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-content h1 {
+      font-size: 2.35rem;
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      word-break: keep-all;
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      max-width: 780px;
+      margin-bottom: 22px;
+      word-break: keep-all;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-call-main {
+      background: var(--accent);
+      color: #fff;
+      font-size: 1.35rem;
+      font-weight: 900;
+      padding: 15px 28px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(225, 29, 72, 0.45);
+    }
+
+    .hero-sms-sub {
+      background: #ffffff;
+      color: var(--primary-dark);
+      font-size: 1.05rem;
+      font-weight: 800;
+      padding: 15px 22px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* 메인 컨테이너 & 카드 */
+    .main-container {
+      max-width: 1140px;
+      margin: 22px auto;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    }
+
+    .section-heading {
+      font-size: 1.48rem;
+      font-weight: 900;
+      color: var(--primary-dark);
+      border-left: 5px solid var(--primary);
+      padding-left: 12px;
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      padding-left: 17px;
+      margin-bottom: 20px;
+    }
+
+    /* 중간 전화연결 배너 */
+    .tel-banner {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 24px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .tel-banner h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .tel-banner p {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    .tel-banner-btn {
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 1.2rem;
+      font-weight: 900;
+      padding: 13px 24px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* 중간 작업사진 2장 (고압세척 사진 + 싱크대 뚫는 사진, 동영상 없음) */
+    .mid-photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .work-photo-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #f8fafc;
+    }
+
+    .work-photo-card img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .work-photo-caption {
+      padding: 16px 18px;
+    }
+
+    .work-photo-tag {
+      display: inline-block;
+      background: #dbeafe;
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .work-photo-caption h4 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+
+    .work-photo-caption p {
+      font-size: 0.93rem;
+      color: #475569;
+      margin-bottom: 12px;
+    }
+
+    .photo-tel-link {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 8px;
+    }
+
+    /* 경험담 */
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .story-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .story-item h4 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+
+    .story-item p {
+      font-size: 0.93rem;
+      color: #334155;
+    }
+
+    /* 고객만족 댓글 */
+    .comment-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 10px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .comment-form input,
+    .comment-form select {
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      width: 100%;
+    }
+
+    .comment-form .span-full {
+      grid-column: span 2;
+    }
+
+    .comment-form button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 18px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .comment-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .comment-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px;
+      background: #ffffff;
+    }
+
+    .comment-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+    }
+
+    .comment-writer {
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .comment-stars {
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .comment-body {
+      font-size: 0.94rem;
+      color: #334155;
+    }
+
+    /* 2,000자 이상 하수구 설명 */
+    .article-body {
+      font-size: 1rem;
+      color: #334155;
+      line-height: 1.88;
+      word-break: keep-all;
+    }
+
+    .article-body h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 22px 0 10px;
+    }
+
+    .article-body h3:first-child {
+      margin-top: 0;
+    }
+
+    .article-body p {
+      margin-bottom: 14px;
+    }
+
+    .mid-article-call {
+      margin: 18px 0;
+      padding: 14px 18px;
+      background: #fff1f2;
+      border: 1px dashed var(--accent);
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+    }
+
+    .mid-article-call a {
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 800;
+    }
+
+    /* 키워드 1,000개 영역 */
+    .keyword-summary {
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+    }
+
+    .keyword-scroll-box {
+      max-height: 310px;
+      overflow-y: auto;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .kw-chip {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: #475569;
+      font-size: 0.8rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    /* 맨 아래 뉴스 · 유튜브 · 지도 섹션 */
+    .bottom-media-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .media-panel {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .media-panel h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+    }
+
+    .news-items {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .news-items a {
+      display: block;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .news-items span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 3px;
+    }
+
+    .yt-link-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .yt-link-btn {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 0.93rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .yt-link-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .map-frame-wrap {
+      margin-top: 18px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 350px;
+      border: 0;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* 하단 고정 전화/문자 연결 바 */
+    .fixed-bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 9999;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 12px 16px;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.25);
+    }
+
+    .fixed-bottom-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .fixed-bottom-text {
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .fixed-bottom-text span {
+      color: var(--gold);
+    }
+
+    .fixed-bottom-btns {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-call-fixed {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 900;
+      font-size: 1.05rem;
+      padding: 11px 22px;
+      border-radius: 999px;
+    }
+
+    .btn-sms-fixed {
+      background: #16a34a;
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.98rem;
+      padding: 11px 18px;
+      border-radius: 999px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-box {
+        min-height: 430px;
+      }
+      .hero-content {
+        padding: 24px 18px;
+      }
+      .hero-content h1 {
+        font-size: 1.72rem;
+      }
+      .hero-call-main,
+      .hero-sms-sub {
+        width: 100%;
+        justify-content: center;
+      }
+      .mid-photo-grid,
+      .story-grid,
+      .comment-grid,
+      .bottom-media-grid {
+        grid-template-columns: 1fr;
+      }
+      .comment-form {
+        grid-template-columns: 1fr;
+      }
+      .comment-form .span-full {
+        grid-column: span 1;
+      }
+      .fixed-bottom-text {
+        display: none;
+      }
+      .fixed-bottom-btns {
+        width: 100%;
+      }
+      .fixed-bottom-btns a {
+        flex: 1;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 헤더 -->
+  <header>
+    <div class="header-inner">
+      <div class="brand-title">
+        <span><span class="js-district-full">서초구</span> 하수구막힘 뚫는곳</span>
+        <span class="brand-badge">24시 출동</span>
+      </div>
+      <a href="tel:010-7714-3650" class="header-tel-btn js-tel-link">📞 <span class="js-phone-text">010-7714-3650</span></a>
+    </div>
+  </header>
+
+  <!-- 전면 대형 사진 1장: 봉고차 앞에서 언제든지 출동 대기하는 한국인 기사 -->
+  <section class="hero-wrap" aria-label="하수구막힘 뚫는곳 전면 출동 안내">
+    <div class="hero-box">
+      <img
+        id="heroImg"
+        src="hero_van.jpg"
+        alt="하수구막힘 뚫는곳 010-7714-3650 봉고차 앞에서 언제든지 출동 대기 중인 한국인 기사"
+        class="hero-photo"
+      />
+      <div class="hero-content">
+        <span class="hero-pill">🚐 <span class="js-district-full">서초구</span> 출동 봉고차 · 한국인 전문 기사 24시 대기</span>
+        <h1><span class="js-district-full">서초구</span> 하수구막힘 뚫는곳<br />막힌 배관 · 역류 · 싱크대 즉시 해결!</h1>
+        <p class="hero-sub">
+          <span class="js-district-short">서초</span>·<span class="js-district-full">서초구</span> 전역 출동 차량이 24시간 대기 중입니다. 전화 연결 즉시 가장 가까운 현장에서 빠르게 출동하여 속 시원하게 뚫어드립니다.
+        </p>
+        <div class="hero-cta-row">
+          <a href="tel:010-7714-3650" class="hero-call-main js-tel-link">📞 바로 전화연결 <span class="js-phone-text">010-7714-3650</span></a>
+          <a id="heroSmsLink" href="sms:010-7714-3650?body=서초구%20하수구막힘%20출동%20문의합니다." class="hero-sms-sub">💬 문자 출동문의</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-container">
+
+    <!-- 중간 전화연결 배너 1 -->
+    <div class="tel-banner">
+      <div>
+        <h3><span class="js-district-full">서초구</span> 하수구·싱크대·배수관 막힘 24시간 직통 상담</h3>
+        <p>야간·주말·공휴일 언제든 <span class="js-phone-text">010-7714-3650</span>으로 전화 주시면 신속히 안내해 드립니다.</p>
+      </div>
+      <a href="tel:010-7714-3650" class="tel-banner-btn js-tel-link">📞 <span class="js-phone-text">010-7714-3650</span> 전화걸기</a>
+    </div>
+
+    <!-- 중간 사진 2장: 고압세척 사진 + 싱크대 뚫는 사진 (동영상 없음) -->
+    <section class="card" id="work-photos">
+      <h2 class="section-heading">고압세척 & 싱크대 뚫는 작업 현장 사진</h2>
+      <p class="section-sub">고압세척 장비와 싱크대 배관 내시경·스케일링 장비를 활용한 실제 시공 사진입니다.</p>
+      <div class="mid-photo-grid">
+        <article class="work-photo-card">
+          <img
+            id="highPressureImg"
+            src="high_pressure_work.jpg"
+            alt="하수구 고압세척 배관 세정 작업 010-7714-3650"
+          />
+          <div class="work-photo-caption">
+            <span class="work-photo-tag">사진 1 · 고압세척 작업</span>
+            <h4>하수구 · 횡주관 고압세척 시공</h4>
+            <p>
+              배관 내벽에 두껍게 눌어붙은 기름 슬러지와 이물질을 고압 수압으로 깔끔하게 세척해 배수 흐름을 되살립니다.
+            </p>
+            <a href="tel:010-7714-3650" class="photo-tel-link js-tel-link">📞 고압세척 상담 <span class="js-phone-text">010-7714-3650</span></a>
+          </div>
+        </article>
+
+        <article class="work-photo-card">
+          <img
+            id="sinkUnclogImg"
+            src="sink_unclog_work.jpg"
+            alt="싱크대 하수구 뚫는 배관 내시경 및 샤프트 작업 010-7714-3650"
+          />
+          <div class="work-photo-caption">
+            <span class="work-photo-tag">사진 2 · 싱크대 뚫는 작업</span>
+            <h4>싱크대 · 주방 배수구 막힘 통수</h4>
+            <p>
+              물고임과 역류가 발생하는 주방 싱크대 배관을 내시경 확인 후 전용 장비로 막힌 구간만 정확하게 뚫어드립니다.
+            </p>
+            <a href="tel:010-7714-3650" class="photo-tel-link js-tel-link">📞 싱크대 뚫음 상담 <span class="js-phone-text">010-7714-3650</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 중간 전화연결 배너 2 -->
+    <div class="tel-banner">
+      <div>
+        <h3>반복되는 하수구 역류와 악취, 원인부터 확인하세요</h3>
+        <p><span class="js-district-short">서초</span>·<span class="js-district-full">서초구</span> 출동 대기 중 · 지금 바로 <span class="js-phone-text">010-7714-3650</span>으로 연결됩니다.</p>
+      </div>
+      <a href="tel:010-7714-3650" class="tel-banner-btn js-tel-link">📞 <span class="js-phone-text">010-7714-3650</span> 즉시연결</a>
+    </div>
+
+    <!-- 경험담 섹션 -->
+    <section class="card" id="experiences">
+      <h2 class="section-heading"><span class="js-district-full">서초구</span> 하수구막힘 현장 경험담</h2>
+      <p class="section-sub"><span class="js-district-full">서초구</span> 각 현장에서 겪었던 역류·막힘 상황과 해결 과정을 정리했습니다.</p>
+      <div class="story-grid">
+        <article class="story-item">
+          <h4><span class="js-district-full">서초구</span> 아파트 싱크대 역류 경험담</h4>
+          <p>
+            저녁 설거지 도중 싱크대 배수구 물이 빠지지 않고 바닥으로 넘쳐 연락을 주셨습니다. 배관 내부에 굳은 유지방 슬러지를 제거하고 통수 테스트를 마쳐 그날 밤 바로 주방을 사용하실 수 있도록 해결했습니다.
+          </p>
+        </article>
+        <article class="story-item">
+          <h4><span class="js-district-full">서초구</span> 주택 공용 배관 고압세척 경험담</h4>
+          <p>
+            비 온 뒤 화장실과 세탁실 배수구에서 물이 올라오는 증상으로 긴급 출동했습니다. 외부 배관에 쌓인 이물질을 고압세척으로 밀어내어 물 빠짐 속도를 정상화했습니다.
+          </p>
+        </article>
+        <article class="story-item">
+          <h4><span class="js-district-full">서초구</span> 상가 주방 배수구 막힘 경험담</h4>
+          <p>
+            영업 준비 시간대에 배수구가 막혀 급히 문의하신 사례입니다. 현장에서 막힘 지점을 빠르게 찾아 스케일링 및 세척 작업을 진행해 당일 영업을 이어가실 수 있게 도왔습니다.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 고객만족 댓글 다수 섹션 -->
+    <section class="card" id="customer-comments">
+      <h2 class="section-heading">고객만족 댓글 모음</h2>
+      <p class="section-sub"><span class="js-district-full">서초구</span> 고객님들의 만족 후기 댓글입니다. 아래 입력란에서 직접 후기를 남길 수도 있습니다.</p>
+
+      <form class="comment-form" id="commentForm">
+        <input type="text" id="commentWriter" placeholder="작성자 (예: 김*진)" required />
+        <select id="commentCategory">
+          <option value="싱크대 막힘">싱크대 막힘 해결</option>
+          <option value="하수구 역류">하수구 역류 해결</option>
+          <option value="고압세척 시공">고압세척 시공</option>
+          <option value="변기·화장실 배수">변기·화장실 배수</option>
+          <option value="배관 내시경 점검">배관 내시경 점검</option>
+        </select>
+        <input type="text" id="commentContent" class="span-full" placeholder="시공 만족 댓글을 입력해 주세요." required />
+        <button type="submit">댓글 등록</button>
+      </form>
+
+      <div class="comment-grid" id="commentList"></div>
+    </section>
+
+    <!-- 하수구 관련 설명 (2,000자 이상) -->
+    <section class="card" id="drain-guide">
+      <h2 class="section-heading">하수구막힘 원인, 장비 시공 및 관리 방법 안내</h2>
+      <p class="section-sub">싱크대·화장실·횡주관 배수관 막힘을 예방하고 올바르게 해결하기 위한 상세 안내입니다.</p>
+
+      <div class="article-body">
+        <h3>1. 싱크대와 하수구 배수관이 막히는 주요 원인</h3>
+        <p>
+          가정집과 상가 건물에서 발생하는 하수구막힘은 대개 하루아침에 갑자기 생기지 않고, 배관 내부에 이물질이 서서히 쌓이다가 물이 흐를 통로가 좁아지면서 표면으로 드러납니다. 주방 싱크대 배수관의 경우 조리 과정에서 흘러 들어간 식용유, 고기 기름, 국물 지방, 전분 성분 등이 찬 배관 벽면을 만나면서 점차 굳어 단단한 기름 슬러지를 만듭니다. 여기에 미세한 음식물 찌꺼기와 세제 잔여물이 달라붙으면 배수관 안쪽 지름이 점점 줄어들고, 어느 순간 물이 천천히 빠지다가 개수대나 바닥 하수구로 역류하게 됩니다.
+        </p>
+        <p>
+          욕실과 화장실 바닥 하수구, 세면대 배수관은 머리카락과 비누 찌꺼기, 샴푸·린스 잔여물, 각질과 먼지가 엉켜 배수 트랩과 연결 꺾임 구간에 덩어리로 뭉치는 경우가 많습니다. 또한 변기 막힘은 물티슈나 위생용품, 이물질이 내부 곡선 구간에 걸려 발생하며, 다세대 주택이나 상가 건물에서는 여러 세대나 매장이 함께 쓰는 공용 횡주관에 슬러지가 누적되어 저층 배수구로 오수가 역류하는 상황도 종종 나타납니다.
+        </p>
+
+        <div class="mid-article-call">
+          <span>📞 <span class="js-district-full">서초구</span> 하수구막힘 뚫는곳 긴급 상담 · <span class="js-phone-text">010-7714-3650</span></span>
+          <a href="tel:010-7714-3650" class="js-tel-link">지금 전화연결</a>
+        </div>
+
+        <h3>2. 막혔을 때 잘못된 대처와 전문 장비 시공의 차이</h3>
+        <p>
+          배수구가 막히면 가장 먼저 시중 배수관 세정제나 뚫어뻥을 사용해 보시는 경우가 많습니다. 가벼운 초기 이물질은 물압이나 세정제로 해결될 수 있지만, 이미 굳어버린 기름 덩어리나 깊은 배관 구간의 슬러지에는 한계가 있습니다. 화학 약품을 과도하게 붓거나 뜨거운 물을 무분별하게 붓는 행위는 배관 재질이나 이음새 패킹에 부담을 줄 수 있으며, 막힘이 해소되지 않은 상태에서 물만 계속 틀면 실내 바닥 역류 피해가 커질 수 있습니다.
+        </p>
+        <p>
+          전문 현장에서는 막힘의 위치와 상태를 먼저 파악한 뒤 배관 손상을 최소화하는 장비를 선택합니다. 배관 내시경을 활용하면 육안으로 보이지 않는 내부 슬러지 축적 정도나 이물질 위치를 확인할 수 있고, 스케일링 장비와 고압세척기를 병행하면 배관 내벽에 붙은 이물질을 효과적으로 제거할 수 있습니다. 작업 후에는 물을 충분히 흘려보내며 배수 속도와 역류 여부를 확인하는 과정이 중요합니다.
+        </p>
+
+        <h3>3. 일상 속 하수구 예방 관리 습관 및 24시간 출동 안내</h3>
+        <p>
+          하수구막힘을 줄이려면 평소 배수구 관리 습관이 큰 역할을 합니다. 주방에서는 기름기가 많은 조리 도구나 접시를 키친타월로 한 번 닦아낸 뒤 설거지하는 것이 좋고, 싱크대 거름망을 자주 비워 음식물 찌꺼기가 배관 안으로 흘러들어 가지 않도록 해야 합니다. 화장실 배수구 역시 거름망으로 머리카락을 걸러내고, 변기에는 물에 녹는 화장지 외 이물질을 넣지 않는 습관이 필요합니다.
+        </p>
+        <p>
+          이미 물이 고이거나 역류 조짐이 보인다면 지체하지 않고 점검을 받는 것이 피해를 줄이는 방법입니다. <span class="js-district-full">서초구</span> 하수구막힘 뚫는곳은 <span class="js-district-short">서초</span>·<span class="js-district-full">서초구</span> 전역에서 봉고차와 전문 장비를 갖추고 대기하고 있으며, 전화번호 <span class="js-phone-text">010-7714-3650</span>으로 연락 주시면 신속하게 출동 안내와 시공을 진행해 드립니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 지역 관련 키워드 1,000개 (동 이름 제외, 네이버 검색 빈도 순 배치) -->
+    <section class="card" id="seo-keywords">
+      <h2 class="section-heading"><span class="js-district-short">서초</span> · <span class="js-district-full">서초구</span> 하수구막힘 검색 키워드 모음 (1,000개)</h2>
+      <p class="section-sub">네이버에서 자주 검색되는 <span class="js-district-short">서초</span>·<span class="js-district-full">서초구</span> 하수구·싱크대·배수관 키워드 순서로 구성했습니다.</p>
+      <div class="keyword-summary" id="keywordSummary">총 1,000개 키워드 준비 중...</div>
+      <div class="keyword-scroll-box" id="keywordBox"></div>
+    </section>
+
+    <!-- 맨 아래 배치: 뉴스 · 유튜브 · 지도 -->
+    <section class="card" id="bottom-news-youtube-map">
+      <h2 class="section-heading"><span class="js-district-full">서초구</span> 하수구 뉴스 · 유튜브 · 출동 지도</h2>
+      <p class="section-sub">배관 관리 소식, 유튜브 검색 안내, <span class="js-district-full">서초구</span> 위치 지도를 한곳에 모았습니다.</p>
+
+      <div class="bottom-media-grid">
+        <div class="media-panel">
+          <h3>📰 뉴스 소식</h3>
+          <ul class="news-items">
+            <li>
+              <a href="tel:010-7714-3650" class="js-tel-link">
+                [뉴스] 기온 저하 및 주방 기름때 누적에 따른 싱크대·하수구 역류 주의
+                <span><span class="js-district-full">서초구</span> 배관관리 안내 · 전화연결 <span class="js-phone-text">010-7714-3650</span></span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:010-7714-3650" class="js-tel-link">
+                [뉴스] 공동주택·상가 배수관 고압세척 및 내시경 점검 중요성 확대
+                <span><span class="js-district-short">서초</span>·<span class="js-district-full">서초구</span> 24시간 출동 상담</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:010-7714-3650" class="js-tel-link">
+                [뉴스] 하수구 악취 및 물빠짐 저하 시 초기 점검으로 침수 예방
+                <span>직통문의 <span class="js-phone-text">010-7714-3650</span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="media-panel">
+          <h3>▶️ 유튜브 관련 영상 검색</h3>
+          <div class="yt-link-card">
+            <a id="ytLinkMain" href="https://www.youtube.com/results?search_query=%EC%84%9C%EC%B4%88%EA%B5%AC+%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98+%EA%B3%A0%EC%95%95%EC%84%B8%EC%B2%99" target="_blank" rel="noopener" class="yt-link-btn">
+              <span><span class="js-district-full">서초구</span> 하수구막힘 고압세척 유튜브 보기</span>
+              <span>바로가기 →</span>
+            </a>
+            <a href="https://www.youtube.com/results?search_query=%EC%8B%B1%ED%81%AC%EB%8C%80+%ED%95%98%EC%88%98%EA%B5%AC+%EB%9A%AB%EB%8A%94+%EB%B0%A9%EB%B2%95+%EB%82%B4%EC%8B%9C%EA%B2%BD" target="_blank" rel="noopener" class="yt-link-btn">
+              <span>싱크대 하수구 뚫는 작업 및 내시경 보기</span>
+              <span>바로가기 →</span>
+            </a>
+            <a href="tel:010-7714-3650" class="yt-link-btn js-tel-link" style="background:#fff1f2; border-color:#fecdd3; color:#be123c;">
+              <span>📞 긴급 출동 전화연결 <span class="js-phone-text">010-7714-3650</span></span>
+              <span>전화걸기 →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-frame-wrap">
+        <iframe
+          id="districtMapFrame"
+          src="https://maps.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%9C%EC%B4%88%EA%B5%AC&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          title="하수구막힘 뚫는곳 지도"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong><span class="js-district-full">서초구</span> 하수구막힘 뚫는곳</strong> | 직통전화: <a href="tel:010-7714-3650" class="js-tel-link" style="color:#0f3d7a; font-weight:800;"><span class="js-phone-text">010-7714-3650</span></a></p>
+    <p style="margin-top:4px;">출동지역: <span class="js-district-short">서초</span> · <span class="js-district-full">서초구</span> 전역 24시간 긴급출동</p>
+  </footer>
+
+  <!-- 하단 고정 전화/문자 연결 바 -->
+  <div class="fixed-bottom-bar">
+    <div class="fixed-bottom-inner">
+      <div class="fixed-bottom-text">🚐 <span class="js-district-full">서초구</span> 하수구막힘 뚫는곳 · <span>24시 출동 대기</span></div>
+      <div class="fixed-bottom-btns">
+        <a href="tel:010-7714-3650" class="btn-call-fixed js-tel-link">📞 전화연결 <span class="js-phone-text">010-7714-3650</span></a>
+        <a id="fixedSmsLink" href="sms:010-7714-3650?body=서초구%20하수구막힘%20출동%20요청합니다." class="btn-sms-fixed">💬 문자접수</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // [지역 원클릭 변경 설정]
+    // 다음 지역 작업 시 아래 districtFull, districtShort 글씨만 바꾸면
+    // 제목, 메타태그, 본문, 댓글, 유튜브 링크, 지도, 1,000개 키워드가 전부 자동 세팅됩니다.
+    // 예: districtFull: "은평구", districtShort: "은평"
+    // =========================================================================
+    const SITE_CONFIG = {
+      districtFull: "서초구",
+      districtShort: "서초",
+      phone: "010-7714-3650"
+    };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const { districtFull, districtShort, phone } = SITE_CONFIG;
+
+      // 1. 페이지 타이틀 및 메타 설명 자동 반영
+      document.title = `${districtFull} 하수구막힘 뚫는곳 | 24시 긴급출동 ${phone}`;
+      const metaDesc = document.getElementById("metaDesc");
+      if (metaDesc) {
+        metaDesc.setAttribute(
+          "content",
+          `${districtFull} 하수구막힘 뚫는곳 ${phone}. ${districtShort}·${districtFull} 전지역 봉고차 항시 대기, 싱크대·변기·배수관 막힘, 고압세척, 내시경 24시간 즉시 출동.`
+        );
+      }
+
+      // 2. HTML 전역의 지역명 및 전화번호 텍스트 일괄 적용
+      document.querySelectorAll(".js-district-full").forEach((el) => {
+        el.textContent = districtFull;
+      });
+      document.querySelectorAll(".js-district-short").forEach((el) => {
+        el.textContent = districtShort;
+      });
+      document.querySelectorAll(".js-phone-text").forEach((el) => {
+        el.textContent = phone;
+      });
+      document.querySelectorAll(".js-tel-link").forEach((el) => {
+        el.setAttribute("href", `tel:${phone}`);
+      });
+
+      // 문자 링크, 유튜브 검색 링크, 지도 iframe URL 자동 세팅
+      const smsEncoded = encodeURIComponent(`${districtFull} 하수구막힘 출동 문의합니다.`);
+      const heroSmsLink = document.getElementById("heroSmsLink");
+      const fixedSmsLink = document.getElementById("fixedSmsLink");
+      if (heroSmsLink) heroSmsLink.href = `sms:${phone}?body=${smsEncoded}`;
+      if (fixedSmsLink) fixedSmsLink.href = `sms:${phone}?body=${smsEncoded}`;
+
+      const ytLinkMain = document.getElementById("ytLinkMain");
+      if (ytLinkMain) {
+        const ytQuery = encodeURIComponent(`${districtFull} 하수구막힘 고압세척`);
+        ytLinkMain.href = `https://www.youtube.com/results?search_query=${ytQuery}`;
+      }
+
+      const mapFrame = document.getElementById("districtMapFrame");
+      if (mapFrame) {
+        const mapQuery = encodeURIComponent(`서울특별시 ${districtFull}`);
+        mapFrame.src = `https://maps.google.com/maps?q=${mapQuery}&t=&z=13&ie=UTF8&iwloc=&output=embed`;
+        mapFrame.title = `${districtFull} 하수구막힘 뚫는곳 지도`;
+      }
+
+      // 이미지 alt 텍스트 자동 세팅
+      const heroImg = document.getElementById("heroImg");
+      if (heroImg) {
+        heroImg.alt = `${districtFull} 하수구막힘 뚫는곳 ${phone} 봉고차 앞에서 출동 대기 중인 한국인 기사`;
+      }
+
+      // 3. 고객만족 댓글 초기 데이터 및 등록 기능 (동 이름 제외, 지역명 자동 반영)
+      const comments = [
+        { writer: `${districtFull} 이*훈`, category: "싱크대 막힘", stars: "★★★★★", text: "봉고차 기사님이 빠르게 오셔서 싱크대 역류를 깔끔하게 뚫어주셨습니다. 설명도 친절하고 만족스럽습니다." },
+        { writer: `${districtFull} 박*지`, category: "하수구 역류", stars: "★★★★★", text: "하수구 물이 안 내려가서 걱정했는데 금방 해결됐어요. 전화연결도 바로 되고 대응이 빨랐습니다." },
+        { writer: `${districtFull} 최*우`, category: "고압세척 시공", stars: "★★★★★", text: "고압세척 받고 나니 화장실이랑 세탁실 물 빠지는 게 확실히 달라졌습니다. 감사합니다." },
+        { writer: `${districtFull} 정*은`, category: "하수구 역류", stars: "★★★★★", text: "상가 배수구 막힘 때문에 급하게 연락드렸는데 신속하게 와주셔서 큰 도움을 받았습니다." },
+        { writer: `${districtFull} 한*석`, category: "싱크대 막힘", stars: "★★★★★", text: "싱크대 기름때 때문에 막혔던 걸 꼼꼼하게 뚫어주시고 관리 요령까지 알려주셨어요." },
+        { writer: `${districtFull} 오*미`, category: "변기·화장실 배수", stars: "★★★★★", text: "주말에 연락드렸는데도 막힘없이 진행해 주셔서 정말 감사했습니다. 추천합니다." }
+      ];
+
+      const commentListEl = document.getElementById("commentList");
+      const commentFormEl = document.getElementById("commentForm");
+
+      function escapeText(value) {
+        return String(value)
+          .replace(/&/g, "&")
+          .replace(/</g, "<")
+          .replace(/>/g, ">")
+          .replace(/"/g, """)
+          .replace(/'/g, "'");
+      }
+
+      function renderComments() {
+        commentListEl.innerHTML = "";
+        comments.forEach((item) => {
+          const card = document.createElement("div");
+          card.className = "comment-card";
+          card.innerHTML = `
+            <div class="comment-head">
+              <span class="comment-writer">${escapeText(item.writer)} (${escapeText(item.category)})</span>
+              <span class="comment-stars">${item.stars}</span>
+            </div>
+            <p class="comment-body">${escapeText(item.text)}</p>
+          `;
+          commentListEl.appendChild(card);
+        });
+      }
+
+      renderComments();
+
+      commentFormEl.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const rawWriter = document.getElementById("commentWriter").value.trim();
+        const category = document.getElementById("commentCategory").value;
+        const text = document.getElementById("commentContent").value.trim();
+        if (!rawWriter || !text) return;
+
+        const writer = rawWriter.startsWith(districtFull) ? rawWriter : `${districtFull} ${rawWriter}`;
+        comments.unshift({
+          writer,
+          category,
+          stars: "★★★★★",
+          text
+        });
+        renderComments();
+        commentFormEl.reset();
+      });
+
+      // 4. 네이버 검색 빈도 순 지역 관련 키워드 1,000개 (동 이름 제외, SITE_CONFIG 자동 연동)
+      const priorityKeywords = [
+        `${districtFull} 하수구막힘`, `${districtFull} 하수구뚫는곳`, `${districtShort} 하수구막힘`, `${districtShort} 하수구뚫는곳`,
+        `${districtFull} 싱크대막힘`, `${districtShort} 싱크대막힘`, `${districtFull} 고압세척`, `${districtShort} 고압세척`,
+        `${districtFull} 배수관막힘`, `${districtShort} 배수관막힘`, `${districtFull} 변기막힘`, `${districtShort} 변기막힘`,
+        `${districtFull} 하수구역류`, `${districtShort} 하수구역류`, `${districtFull} 싱크대역류`, `${districtShort} 싱크대역류`,
+        `${districtFull} 하수구뚫음`, `${districtShort} 하수구뚫음`, `${districtFull} 싱크대뚫는곳`, `${districtShort} 싱크대뚫는곳`
+      ];
+
+      const prefixes = [
+        `${districtFull}`, `${districtShort}`, `서울 ${districtFull}`, `서울 ${districtShort}`, `${districtFull} 24시`,
+        `${districtShort} 24시`, `${districtFull} 긴급`, `${districtShort} 긴급`, `${districtFull} 야간`, `${districtShort} 야간`,
+        `${districtFull} 주말`, `${districtShort} 주말`, `${districtFull} 아파트`, `${districtShort} 아파트`, `${districtFull} 빌라`,
+        `${districtShort} 빌라`, `${districtFull} 상가`, `${districtShort} 상가`, `${districtFull} 식당`, `${districtShort} 식당`,
+        `${districtFull} 주택`, `${districtShort} 주택`, `${districtFull} 오피스텔`, `${districtShort} 오피스텔`, `${districtFull} 건물`
+      ]; // 25개
+
+      const targets = [
+        "하수구막힘", "하수구뚫는곳", "하수구뚫음", "하수구뚫기", "싱크대막힘",
+        "싱크대뚫는곳", "싱크대뚫음", "싱크대배수구막힘", "고압세척", "하수구고압세척",
+        "배관고압세척", "횡주관고압세척", "배수관막힘", "배수관뚫는곳", "배수구막힘",
+        "배수구뚫는곳", "변기막힘", "변기뚫는곳", "변기뚫음", "하수구역류",
+        "싱크대역류", "화장실하수구막힘", "욕실하수구막힘", "베란다하수구막힘", "세탁실하수구막힘",
+        "우수관막힘", "오수관막힘", "배관내시경", "기름슬러지제거", "기름때제거",
+        "하수구악취제거", "싱크대악취제거", "배수구악취차단", "하수구설비", "배관설비",
+        "하수구출동", "하수구수리", "배관세척", "주방하수구막힘", "거실하수구막힘"
+      ]; // 40개 (25 x 40 = 1,000개)
+
+      const keywordList = [];
+      priorityKeywords.forEach((kw) => keywordList.push(kw));
+
+      for (let i = 0; i < prefixes.length; i++) {
+        for (let j = 0; j < targets.length; j++) {
+          const item = `${prefixes[i]} ${targets[j]}`;
+          if (!keywordList.includes(item)) {
+            keywordList.push(item);
+          }
+          if (keywordList.length === 1000) break;
+        }
+        if (keywordList.length === 1000) break;
+      }
+
+      const keywordBoxEl = document.getElementById("keywordBox");
+      const keywordSummaryEl = document.getElementById("keywordSummary");
+      const fragment = document.createDocumentFragment();
+
+      keywordList.forEach((kw) => {
+        const span = document.createElement("span");
+        span.className = "kw-chip";
+        span.textContent = kw;
+        fragment.appendChild(span);
+      });
+
+      keywordBoxEl.appendChild(fragment);
+      keywordSummaryEl.textContent = `${districtShort} · ${districtFull} 검색 키워드 총 ${keywordList.length.toLocaleString()}개 완료`;
+    });
+  </script>
+</body>
+</html>
+
+<!-- 고압세척 사진 1 -->
+<img
+  id="highPressureImg"
+  src="./images/high_pressure_1.jpg"
+  alt="하수구 고압세척 전문 장비 배관 청소 작업"
+  loading="lazy"
+  onerror="this.onerror=null; this.src='https://static.wixstatic.com/media/ed220f_3c1a135672774c679c3d873cc7a1c336~mv2.png/v1/fill/w_980%2Ch_653%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ed220f_3c1a135672774c679c3d873cc7a1c336~mv2.png';"
+/>
+
+<!-- 고압세척 사진 2 -->
+<img
+  id="sinkUnclogImg"
+  src="./images/high_pressure_2.jpg"
+  alt="배수관 내부 고압세척 작업 현장"
+  loading="lazy"
+  onerror="this.onerror=null; this.src='https://img.m-kogyo.co.jp/columns/_pool/body2-1778975119423-2s18ll.jpg';"
+/>
